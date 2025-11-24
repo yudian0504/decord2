@@ -43,7 +43,7 @@
 #endif
 
 // DECORD version
-#define DECORD_VERSION "2.0.0"
+#define DECORD_VERSION "2.1.0"
 
 
 // DECORD Runtime is DLPack compatible.
